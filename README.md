@@ -1,5 +1,5 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/icons/sage-paper-light.png" width="40" height="40" align="absmiddle" alt="Sage Paper Light icon">&nbsp; Sage Paper Light
+  <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/icons/sage-paper-light.png" width="40" height="40" align="absmiddle" alt="Sage Paper icon">&nbsp; Sage Paper
 </h1>
 
 > Warm paper. Soft sage. A touch of forest green.
@@ -93,7 +93,7 @@ The dark theme is self-contained: it ships its own TextMate rules and workbench 
 
 ## Get started
 
-1. Install [**Sage Paper Light** from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Junxi.sage-paper-light). For a local VSIX package, use **Extensions → … → Install from VSIX…**.
+1. Install [**Sage Paper** from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Junxi.sage-paper-light). For a local VSIX package, use **Extensions → … → Install from VSIX…**.
 2. Open the Command Palette with **⌘⇧P** on macOS or **Ctrl+Shift+P** on Windows/Linux.
 3. Run **Preferences: Color Theme** and select **Sage Paper Light** or **Sage Paper Dark**.
 
