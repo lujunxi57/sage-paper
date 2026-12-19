@@ -9,6 +9,8 @@
     "disabledForeground": "#B4AD9880",
     "focusBorder": "#8DB86ED9",
     "contrastBorder": "#2A2C2300",
+    "browser.border": "#2A2C2300",
+    "agentsPanel.border": "#2A2C2300",
     "errorForeground": "#E5817B",
     "icon.foreground": "#B4AD98",
     "selection.background": "#384933",

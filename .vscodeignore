@@ -3,4 +3,4 @@
 *.vsix
 
 media/**
-!media/icons/sage-paper-light.png
+!media/icons/sage-paper.png

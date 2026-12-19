@@ -2,7 +2,6 @@
   "$schema": "vscode://schemas/color-theme",
   "name": "Sage Paper Light",
   "type": "light",
-  "include": "./base/light_plus.json",
   "semanticHighlighting": true,
   "colors": {
     "foreground": "#243A30",
@@ -10,6 +9,8 @@
     "disabledForeground": "#52665A80",
     "focusBorder": "#206B5C99",
     "contrastBorder": "#00000000",
+    "browser.border": "#00000000",
+    "agentsPanel.border": "#00000000",
     "errorForeground": "#AA3C36",
     "icon.foreground": "#52665A",
     "selection.background": "#D5E8D9",
@@ -786,6 +787,20 @@
       "settings": {
         "foreground": "#52665A",
         "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Markup underline",
+      "scope": "markup.underline",
+      "settings": {
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Markup strikethrough",
+      "scope": "markup.strikethrough",
+      "settings": {
+        "fontStyle": "strikethrough"
       }
     },
     {

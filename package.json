@@ -2,7 +2,7 @@
   "name": "sage-paper-light",
   "displayName": "Sage Paper",
   "description": "%description%",
-  "version": "0.2.10",
+  "version": "0.2.11",
   "publisher": "Junxi",
   "license": "MIT",
   "engines": {
@@ -43,5 +43,5 @@
   "bugs": {
     "url": "https://github.com/lujunxi57/sage-paper-vscode/issues"
   },
-  "icon": "media/icons/sage-paper-light.png"
+  "icon": "media/icons/sage-paper.png"
 }

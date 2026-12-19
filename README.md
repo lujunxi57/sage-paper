@@ -1,5 +1,5 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper-vscode/main/media/icons/sage-paper-light.png" width="40" height="40" align="absmiddle" alt="Sage Paper icon">&nbsp; Sage Paper
+  <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper-vscode/main/media/icons/sage-paper.png" width="40" height="40" align="absmiddle" alt="Sage Paper icon">&nbsp; Sage Paper
 </h1>
 
 > Warm paper. Soft sage. A touch of forest green.
@@ -32,13 +32,17 @@ The integrated terminal shares the editor's background and includes a matching 1
 - **A dark theme that keeps the green** — warm moss surfaces, parchment text, a low-glare moss status bar, and sage-green accents; the same forest family, tuned for night.
 - **Grounded forest accents** — active tabs, focus borders, the cursor, buttons, and the workspace status bar share the same green.
 - **A considered syntax palette** — muted plum keywords, rose strings, gold functions, teal variables, and forest-green types.
-- **TextMate and semantic tokens** — includes Light+ grammar coverage with custom syntax roles and semantic highlighting enabled. Semantic colors depend on the language extension providing tokens.
+- **TextMate and semantic tokens** — both themes ship their own TextMate rules and semantic highlighting enabled. Semantic colors depend on the language extension providing tokens.
 - **Beyond the editor** — color mappings for the terminal, Git decorations, diffs, diagnostics, search, minimap, notebooks, settings, and chat.
 - **A static theme** — no extension runtime, background tasks, telemetry, or network requests.
 
 ## Palette
 
-### Workbench surfaces
+Both themes are self-contained: each ships its own TextMate rules, semantic token colors, and the same set of workbench color keys, with no `include` and no base theme.
+
+### Sage Paper Light
+
+#### Workbench surfaces
 
 | Role | Color | Where it appears |
 | --- | --- | --- |
@@ -50,7 +54,7 @@ The integrated terminal shares the editor's background and includes a matching 1
 | Forest green | `#206B5C` | Focus, cursor, buttons, and workspace status bar |
 | Mist green | `#D5E8D9` | Selections |
 
-### Syntax roles
+#### Syntax roles
 
 | Role | Color |
 | --- | --- |
@@ -62,9 +66,9 @@ The integrated terminal shares the editor's background and includes a matching 1
 | Variables, parameters, and properties | `#246C6B` |
 | Types, classes, and interfaces | `#206B5C` |
 
-These are the theme's role mappings. Individual grammar scopes and language-provided semantic tokens may use inherited Light+ rules.
+### Sage Paper Dark
 
-### Dark theme surfaces
+#### Workbench surfaces
 
 | Role | Color | Where it appears |
 | --- | --- | --- |
@@ -77,7 +81,7 @@ These are the theme's role mappings. Individual grammar scopes and language-prov
 | Deep moss green | `#354C33` | Workspace status bar |
 | Moss selection | `#384933` | Selections |
 
-### Dark theme syntax roles
+#### Syntax roles
 
 | Role | Color |
 | --- | --- |
@@ -89,7 +93,7 @@ These are the theme's role mappings. Individual grammar scopes and language-prov
 | Variables, parameters, and properties | `#90B5CA` |
 | Types, classes, and interfaces | `#70BA9C` |
 
-The dark theme is self-contained: it ships its own TextMate rules and workbench colors instead of inheriting a base theme, and covers the same set of workbench color keys as the light theme.
+These are the themes' role mappings. Individual grammar scopes and language-provided semantic tokens may refine them, and the dark theme's 16-color ANSI terminal palette is tuned for its moss background.
 
 ## Get started
 
@@ -105,7 +109,7 @@ The extension provides one light theme and one dark theme. Your font, icon theme
 
 Palette, workbench colors, and syntax refinements by **Junxi**.
 
-Base TextMate coverage derives from Microsoft's **Light+** and **Light (Visual Studio)** themes; the dark theme carries its own self-contained rules.
+TextMate scope coverage follows Microsoft's **Light+** and **Light (Visual Studio)** conventions; both themes ship their own self-contained rules and include no base theme file.
 
 The editor and terminal previews above are actual VS Code captures.
 
