@@ -46,25 +46,25 @@ Both themes are self-contained: each ships its own TextMate rules, semantic toke
 
 | Role | Color | Where it appears |
 | --- | --- | --- |
-| Warm paper | `#F6F5E9` | Title bar and panels |
-| Pale sage | `#F0F1E6` | Editor and terminal |
-| Soft sage | `#EBEEE2` | Sidebar, activity bar, and inactive tabs |
-| Cream | `#FFFDF4` | Inputs, menus, and floating widgets |
-| Deep green | `#243A30` | Main text |
-| Forest green | `#206B5C` | Focus, cursor, buttons, and workspace status bar |
-| Mist green | `#D5E8D9` | Selections |
+| Warm paper | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/f6f5e9.png" width="20" height="14" align="absmiddle" alt=""> `#F6F5E9` | Title bar and panels |
+| Pale sage | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/f0f1e6.png" width="20" height="14" align="absmiddle" alt=""> `#F0F1E6` | Editor and terminal |
+| Soft sage | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/ebeee2.png" width="20" height="14" align="absmiddle" alt=""> `#EBEEE2` | Sidebar, activity bar, and inactive tabs |
+| Cream | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/fffdf4.png" width="20" height="14" align="absmiddle" alt=""> `#FFFDF4` | Inputs, menus, and floating widgets |
+| Deep green | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/243a30.png" width="20" height="14" align="absmiddle" alt=""> `#243A30` | Main text |
+| Forest green | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/206b5c.png" width="20" height="14" align="absmiddle" alt=""> `#206B5C` | Focus, cursor, buttons, and workspace status bar |
+| Mist green | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/d5e8d9.png" width="20" height="14" align="absmiddle" alt=""> `#D5E8D9` | Selections |
 
 #### Syntax roles
 
 | Role | Color |
 | --- | --- |
-| Comments | `#5B7063` |
-| Keywords | `#88436E` |
-| Strings | `#A14E53` |
-| Numbers and booleans | `#2D7048` |
-| Functions and methods | `#82620E` |
-| Variables, parameters, and properties | `#246C6B` |
-| Types, classes, and interfaces | `#206B5C` |
+| Comments | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/5b7063.png" width="20" height="14" align="absmiddle" alt=""> `#5B7063` |
+| Keywords | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/88436e.png" width="20" height="14" align="absmiddle" alt=""> `#88436E` |
+| Strings | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/a14e53.png" width="20" height="14" align="absmiddle" alt=""> `#A14E53` |
+| Numbers and booleans | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/2d7048.png" width="20" height="14" align="absmiddle" alt=""> `#2D7048` |
+| Functions and methods | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/82620e.png" width="20" height="14" align="absmiddle" alt=""> `#82620E` |
+| Variables, parameters, and properties | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/246c6b.png" width="20" height="14" align="absmiddle" alt=""> `#246C6B` |
+| Types, classes, and interfaces | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/206b5c.png" width="20" height="14" align="absmiddle" alt=""> `#206B5C` |
 
 ### Sage Paper Dark
 
@@ -72,26 +72,26 @@ Both themes are self-contained: each ships its own TextMate rules, semantic toke
 
 | Role | Color | Where it appears |
 | --- | --- | --- |
-| Warm moss charcoal | `#2A2C23` | Editor, terminal, and active tab |
-| Deep moss frame | `#20221B` | Sidebar, activity bar, and inactive tabs |
-| Moss panel | `#25271E` | Title bar and panels |
-| Parchment card | `#33362B` | Inputs, menus, and floating widgets |
-| Parchment text | `#E4DCC8` | Main text |
-| Sage leaf green | `#8DB86E` | Focus, cursor, buttons, and badges |
-| Deep moss green | `#354C33` | Workspace status bar |
-| Moss selection | `#384933` | Selections |
+| Warm moss charcoal | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/2a2c23.png" width="20" height="14" align="absmiddle" alt=""> `#2A2C23` | Editor, terminal, and active tab |
+| Deep moss frame | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/20221b.png" width="20" height="14" align="absmiddle" alt=""> `#20221B` | Sidebar, activity bar, and inactive tabs |
+| Moss panel | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/25271e.png" width="20" height="14" align="absmiddle" alt=""> `#25271E` | Title bar and panels |
+| Parchment card | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/33362b.png" width="20" height="14" align="absmiddle" alt=""> `#33362B` | Inputs, menus, and floating widgets |
+| Parchment text | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/e4dcc8.png" width="20" height="14" align="absmiddle" alt=""> `#E4DCC8` | Main text |
+| Sage leaf green | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/8db86e.png" width="20" height="14" align="absmiddle" alt=""> `#8DB86E` | Focus, cursor, buttons, and badges |
+| Deep moss green | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/354c33.png" width="20" height="14" align="absmiddle" alt=""> `#354C33` | Workspace status bar |
+| Moss selection | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/384933.png" width="20" height="14" align="absmiddle" alt=""> `#384933` | Selections |
 
 #### Syntax roles
 
 | Role | Color |
 | --- | --- |
-| Comments | `#969E82` |
-| Keywords | `#DD8B72` |
-| Strings | `#93C082` |
-| Numbers and booleans | `#C79CC8` |
-| Functions and methods | `#DFB96E` |
-| Variables, parameters, and properties | `#90B5CA` |
-| Types, classes, and interfaces | `#70BA9C` |
+| Comments | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/969e82.png" width="20" height="14" align="absmiddle" alt=""> `#969E82` |
+| Keywords | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/dd8b72.png" width="20" height="14" align="absmiddle" alt=""> `#DD8B72` |
+| Strings | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/93c082.png" width="20" height="14" align="absmiddle" alt=""> `#93C082` |
+| Numbers and booleans | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/c79cc8.png" width="20" height="14" align="absmiddle" alt=""> `#C79CC8` |
+| Functions and methods | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/dfb96e.png" width="20" height="14" align="absmiddle" alt=""> `#DFB96E` |
+| Variables, parameters, and properties | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/90b5ca.png" width="20" height="14" align="absmiddle" alt=""> `#90B5CA` |
+| Types, classes, and interfaces | <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/palette/70ba9c.png" width="20" height="14" align="absmiddle" alt=""> `#70BA9C` |
 
 These are the themes' role mappings. Individual grammar scopes and language-provided semantic tokens may refine them, and the dark theme's 16-color ANSI terminal palette is tuned for its moss background.
 
