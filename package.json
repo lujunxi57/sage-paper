@@ -2,7 +2,7 @@
   "name": "sage-paper-light",
   "displayName": "Sage Paper",
   "description": "%description%",
-  "version": "0.2.11",
+  "version": "0.2.12",
   "publisher": "Junxi",
   "license": "MIT",
   "engines": {
@@ -37,11 +37,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/lujunxi57/sage-paper-vscode.git"
+    "url": "https://github.com/lujunxi57/sage-paper.git"
   },
-  "homepage": "https://github.com/lujunxi57/sage-paper-vscode#readme",
+  "homepage": "https://github.com/lujunxi57/sage-paper#readme",
   "bugs": {
-    "url": "https://github.com/lujunxi57/sage-paper-vscode/issues"
+    "url": "https://github.com/lujunxi57/sage-paper/issues"
   },
   "icon": "media/icons/sage-paper.png"
 }
