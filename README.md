@@ -12,19 +12,19 @@
 
 ## Preview
 
-### The workbench
+### Sage Paper Light
 
-Python and TypeScript side by side, with warm editor surfaces, sage navigation, and restrained syntax colors.
+![Sage Paper Light — Python and TypeScript workbench](https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/previews/sage-paper-workbench-light.png)
 
-![Sage Paper Light — Python and TypeScript workbench](https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/previews/sage-paper-workbench.png)
+![Sage Paper Light — integrated terminal and syntax highlighting](https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/previews/sage-paper-terminal-light.png)
 
-### The terminal
+### Sage Paper Dark
 
-The integrated terminal shares the editor's background and includes a matching 16-color ANSI palette.
+![Sage Paper Dark — Python and TypeScript workbench](https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/previews/sage-paper-workbench-dark.png)
 
-![Sage Paper Light — integrated terminal and syntax highlighting](https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/previews/sage-paper-terminal.png)
+![Sage Paper Dark — integrated terminal and syntax highlighting](https://raw.githubusercontent.com/lujunxi57/sage-paper/main/media/previews/sage-paper-terminal-dark.png)
 
-*Captured in VS Code on macOS with the bundled theme, Menlo, and demonstration files. Fonts, icons, and editor layout are controlled by VS Code settings. Screenshots show the light theme; the dark theme has not been captured yet.*
+*Captured in VS Code on macOS with the bundled themes, Menlo, and the same demonstration files in light and dark. Each set shows Python and TypeScript side by side and the integrated terminal with the matching 16-color ANSI palette. Fonts, icons, and editor layout are controlled by VS Code settings.*
 
 ## Designed for a calmer workbench
 
