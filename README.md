@@ -6,9 +6,9 @@
 
 ![Sage Paper — a quiet desk with notebooks, pens, and warm coffee](https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/illustrations/sage-paper-desk.png)
 
-**Sage Paper Light** is a quiet light theme for Visual Studio Code, with a palette hand-tuned by **Junxi**. Warm paper and soft sage surfaces give the workbench a gentle rhythm; forest-green accents keep focus, navigation, and selections easy to follow. Muted plum, rose, gold, and teal bring a considered balance to syntax highlighting.
+**Sage Paper** is a quiet pair of light and dark themes for Visual Studio Code, with a palette hand-tuned by **Junxi**. **Sage Paper Light** builds the workbench from warm paper and soft sage surfaces, with forest-green accents that keep focus, navigation, and selections easy to follow. **Sage Paper Dark** is its night-time counterpart: warm moss-and-parchment surfaces, a low-glare moss status bar, and the same green family carried into the syntax palette. Muted plum, rose, gold, and teal bring a considered balance to syntax highlighting.
 
-**Light theme** · **VS Code 1.85+** · **TextMate + semantic highlighting** · **MIT**
+**Light & dark themes** · **VS Code 1.85+** · **TextMate + semantic highlighting** · **MIT**
 
 ## Preview
 
@@ -24,11 +24,12 @@ The integrated terminal shares the editor's background and includes a matching 1
 
 ![Sage Paper Light — integrated terminal and syntax highlighting](https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/previews/sage-paper-terminal.png)
 
-*Captured in VS Code on macOS with the bundled theme, Menlo, and demonstration files. Fonts, icons, and editor layout are controlled by VS Code settings.*
+*Captured in VS Code on macOS with the bundled theme, Menlo, and demonstration files. Fonts, icons, and editor layout are controlled by VS Code settings. Screenshots show the light theme; the dark theme has not been captured yet.*
 
 ## Designed for a calmer workbench
 
 - **Layered light surfaces** — warm paper, pale sage, and soft cream distinguish the editor, sidebar, panels, and floating controls.
+- **A dark theme that keeps the green** — warm moss surfaces, parchment text, a low-glare moss status bar, and sage-green accents; the same forest family, tuned for night.
 - **Grounded forest accents** — active tabs, focus borders, the cursor, buttons, and the workspace status bar share the same green.
 - **A considered syntax palette** — muted plum keywords, rose strings, gold functions, teal variables, and forest-green types.
 - **TextMate and semantic tokens** — includes Light+ grammar coverage with custom syntax roles and semantic highlighting enabled. Semantic colors depend on the language extension providing tokens.
@@ -63,21 +64,48 @@ The integrated terminal shares the editor's background and includes a matching 1
 
 These are the theme's role mappings. Individual grammar scopes and language-provided semantic tokens may use inherited Light+ rules.
 
+### Dark theme surfaces
+
+| Role | Color | Where it appears |
+| --- | --- | --- |
+| Warm moss charcoal | `#2A2C23` | Editor, terminal, and active tab |
+| Deep moss frame | `#20221B` | Sidebar, activity bar, and inactive tabs |
+| Moss panel | `#25271E` | Title bar and panels |
+| Parchment card | `#33362B` | Inputs, menus, and floating widgets |
+| Parchment text | `#E4DCC8` | Main text |
+| Sage leaf green | `#8DB86E` | Focus, cursor, buttons, and badges |
+| Deep moss green | `#354C33` | Workspace status bar |
+| Moss selection | `#384933` | Selections |
+
+### Dark theme syntax roles
+
+| Role | Color |
+| --- | --- |
+| Comments | `#969E82` |
+| Keywords | `#DD8B72` |
+| Strings | `#93C082` |
+| Numbers and booleans | `#C79CC8` |
+| Functions and methods | `#DFB96E` |
+| Variables, parameters, and properties | `#90B5CA` |
+| Types, classes, and interfaces | `#70BA9C` |
+
+The dark theme is self-contained: it ships its own TextMate rules and workbench colors instead of inheriting a base theme, and covers the same set of workbench color keys as the light theme.
+
 ## Get started
 
 1. Install [**Sage Paper Light** from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=Junxi.sage-paper-light). For a local VSIX package, use **Extensions → … → Install from VSIX…**.
 2. Open the Command Palette with **⌘⇧P** on macOS or **Ctrl+Shift+P** on Windows/Linux.
-3. Run **Preferences: Color Theme** and select **Sage Paper Light**.
+3. Run **Preferences: Color Theme** and select **Sage Paper Light** or **Sage Paper Dark**.
 
 For the theme picker shortcut, use **⌘K, ⌘T** on macOS or **Ctrl+K, Ctrl+T** on Windows/Linux.
 
-The extension provides one light theme. Your font, icon theme, and editor layout stay configurable independently.
+The extension provides one light theme and one dark theme. Your font, icon theme, and editor layout stay configurable independently.
 
 ## Credits & license
 
 Palette, workbench colors, and syntax refinements by **Junxi**.
 
-Base TextMate coverage derives from Microsoft's **Light+** and **Light (Visual Studio)** themes.
+Base TextMate coverage derives from Microsoft's **Light+** and **Light (Visual Studio)** themes; the dark theme carries its own self-contained rules.
 
 The editor and terminal previews above are actual VS Code captures.
 

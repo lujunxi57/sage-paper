@@ -1,8 +1,8 @@
 {
   "name": "sage-paper-light",
-  "displayName": "%displayName%",
+  "displayName": "Sage Paper Light",
   "description": "%description%",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "publisher": "Junxi",
   "license": "MIT",
   "engines": {
@@ -14,6 +14,7 @@
   "keywords": [
     "theme",
     "light",
+    "dark",
     "green",
     "sage",
     "paper"
@@ -22,9 +23,15 @@
     "themes": [
       {
         "id": "Sage Paper Light",
-        "label": "%themeLabel%",
+        "label": "Sage Paper Light",
         "uiTheme": "vs",
         "path": "./themes/sage-paper-light-color-theme.json"
+      },
+      {
+        "id": "Sage Paper Dark",
+        "label": "Sage Paper Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sage-paper-dark-color-theme.json"
       }
     ]
   },
