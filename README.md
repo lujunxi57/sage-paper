@@ -1,10 +1,10 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/icons/sage-paper-light.png" width="40" height="40" align="absmiddle" alt="Sage Paper icon">&nbsp; Sage Paper
+  <img src="https://raw.githubusercontent.com/lujunxi57/sage-paper-vscode/main/media/icons/sage-paper-light.png" width="40" height="40" align="absmiddle" alt="Sage Paper icon">&nbsp; Sage Paper
 </h1>
 
 > Warm paper. Soft sage. A touch of forest green.
 
-![Sage Paper — a quiet desk with notebooks, pens, and warm coffee](https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/illustrations/sage-paper-desk.png)
+![Sage Paper — a quiet desk with notebooks, pens, and warm coffee](https://raw.githubusercontent.com/lujunxi57/sage-paper-vscode/main/media/illustrations/sage-paper-desk.png)
 
 **Sage Paper** is a quiet pair of light and dark themes for Visual Studio Code, with a palette hand-tuned by **Junxi**. **Sage Paper Light** builds the workbench from warm paper and soft sage surfaces, with forest-green accents that keep focus, navigation, and selections easy to follow. **Sage Paper Dark** is its night-time counterpart: warm moss-and-parchment surfaces, a low-glare moss status bar, and the same green family carried into the syntax palette. Muted plum, rose, gold, and teal bring a considered balance to syntax highlighting.
 
@@ -16,13 +16,13 @@
 
 Python and TypeScript side by side, with warm editor surfaces, sage navigation, and restrained syntax colors.
 
-![Sage Paper Light — Python and TypeScript workbench](https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/previews/sage-paper-workbench.png)
+![Sage Paper Light — Python and TypeScript workbench](https://raw.githubusercontent.com/lujunxi57/sage-paper-vscode/main/media/previews/sage-paper-workbench.png)
 
 ### The terminal
 
 The integrated terminal shares the editor's background and includes a matching 16-color ANSI palette.
 
-![Sage Paper Light — integrated terminal and syntax highlighting](https://raw.githubusercontent.com/lujunxi57/sage-paper-light-vscode/main/media/previews/sage-paper-terminal.png)
+![Sage Paper Light — integrated terminal and syntax highlighting](https://raw.githubusercontent.com/lujunxi57/sage-paper-vscode/main/media/previews/sage-paper-terminal.png)
 
 *Captured in VS Code on macOS with the bundled theme, Menlo, and demonstration files. Fonts, icons, and editor layout are controlled by VS Code settings. Screenshots show the light theme; the dark theme has not been captured yet.*
 
@@ -109,4 +109,4 @@ Base TextMate coverage derives from Microsoft's **Light+** and **Light (Visual S
 
 The editor and terminal previews above are actual VS Code captures.
 
-Released under the **MIT License**. See [LICENSE](https://github.com/lujunxi57/sage-paper-light-vscode/blob/main/LICENSE) and [NOTICE](https://github.com/lujunxi57/sage-paper-light-vscode/blob/main/NOTICE) for licensing and attribution.
+Released under the **MIT License**. See [LICENSE](https://github.com/lujunxi57/sage-paper-vscode/blob/main/LICENSE) and [NOTICE](https://github.com/lujunxi57/sage-paper-vscode/blob/main/NOTICE) for licensing and attribution.
